@@ -6,7 +6,7 @@
 
 [[Lab 5-1]]
 
-[[Lab 6-1]]
+[Lab 6-1](https://github.com/jude-lindale/NET-330-02/wiki/Lab-6%E2%80%901-Static-NAT)
 
 [[Lab 6-2]]
 
