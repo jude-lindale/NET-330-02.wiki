@@ -6,7 +6,7 @@
 
 [[Lab 5-1]]
 
-[[Lab 6-1]]
+[[Lab 6-1 Static NAT]]
 
 [[Lab 6-2]]
 
