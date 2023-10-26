@@ -14,3 +14,5 @@
 
 [[Lab 9-1: Build a Network Challenge - 1]]
 
+[[Lab 9-2: Build a Network Challenge 2 - BGP]]
+
