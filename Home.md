@@ -11,3 +11,6 @@
 [[Lab 6-2 NAT PAT]]
 
 [[Lab 8-1B OSPF PT Activity]]
+
+[[Lab 9-1: Build a Network Challenge - 1]]
+
