@@ -74,3 +74,48 @@ West | 10.3.40.0 | 255.255.255.0 | 10.3.40.1 | West-Router
       router ospf 1
       network 10.3.1.32 0.0.0.3 area 0
       network 10.3.40.0 0.0.0.255 area 0
+
+# Authentication
+
+## Boarder-Router1
+
+      enable 
+      config t 
+      interface GigabitEthernet 0/0 
+      ip ospf message-digest-key 1 md5 testing 
+      ip ospf authentication message-digest
+
+## East-Router2
+
+      enable 
+      config t 
+      interface GigabitEthernet 0/0 
+      ip ospf message-digest-key 1 md5 testing 
+      ip ospf authentication message-digest
+
+## DataCenter-Router3
+
+      enable 
+      config t 
+      interface GigabitEthernet 0/0 
+      ip ospf message-digest-key 1 md5 testing 
+      ip ospf authentication message-digest 
+      exit
+      interface GigabitEthernet 0/1 
+      ip ospf message-digest-key 1 md5 testing 
+      ip ospf authentication message-digest 
+      exit
+      interface GigabitEthernet 0/2 
+      ip ospf message-digest-key 1 md5 testing 
+      ip ospf authentication message-digest
+
+## West-Router4
+
+      enable 
+      config t 
+      interface GigabitEthernet 0/0 
+      ip ospf message-digest-key 1 md5 testing 
+      ip ospf authentication message-digest
+
+
+![image](https://github.com/jude-lindale/NET-330-02/assets/70959569/6e191326-98e5-417b-a2e3-36cff1f9d296)
