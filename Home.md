@@ -9,4 +9,5 @@
 [Lab 6-1 Static NAT](https://github.com/jude-lindale/NET-330-02/wiki/Lab-6%E2%80%901-Static-NAT)
 
 [[Lab 6-2 NAT PAT]]
+
 [[Lab 8-1B OSPF PT Activity]]
